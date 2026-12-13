@@ -274,8 +274,8 @@ Bu proje [MIT Lisansı](LICENSE) altında açık kaynak olarak sunulmuştur.
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="teknofest-blokzincir-milli-zincir — Arat Dynamics" />
+<img src="./assets/teknofest-project-footer.svg" width="100%" alt="teknofest-blokzincir-milli-zincir — TEKNOFEST Arat Dynamics" />
 <br/>
-<sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
+<sub><a href="https://www.teknofest.org/"><strong>TEKNOFEST</strong></a> · <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
 <!-- /ARAT-DYNAMICS-BRAND -->
